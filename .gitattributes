@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.html text
+*.css text
+*.js text
+*.json text
+*.md text
+*.svg text
+*.png binary
+*.jpg binary

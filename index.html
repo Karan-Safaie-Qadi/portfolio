@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Karan Safaie Qadi - Full-Stack Web Developer Portfolio">
+  <meta name="keywords" content="web developer, full-stack, portfolio, HTML, CSS, JavaScript">
+  <meta name="author" content="Karan Safaie Qadi">
+  <meta property="og:title" content="Karan Safaie Qadi | Portfolio">
+  <meta property="og:description" content="Full-Stack Web Developer Portfolio">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://karan-safaie-qadi.github.io/portfolio/">
+  <link rel="canonical" href="https://karan-safaie-qadi.github.io/portfolio/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+  <title>Karan Safaie Qadi | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="loader" class="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Karan<span>.</span></a>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="icon-sun">☀️</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+        <button id="langToggle" class="lang-toggle" aria-label="Toggle language">EN</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="section hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting" data-en="Hello, I'm" data-fa="سلام، من">Hello, I'm</p>
+          <h1 class="hero-name">Karan Safaie Qadi</h1>
+          <h2 class="hero-title">
+            <span class="typing-text" id="typingText"></span>
+            <span class="cursor">|</span>
+          </h2>
+          <p class="hero-desc" data-en="Full-Stack Web Developer passionate about building clean, fast, and user-friendly web applications." data-fa="توسعه‌دهنده full-stack وب با علاقه به ساختن اپلیکیشن‌های تمیز، سریع و کاربرپسند.">
+            Full-Stack Web Developer passionate about building clean, fast, and user-friendly web applications.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+          <div class="hero-social">
+            <a href="https://github.com/Karan-Safaie-Qadi" target="_blank" rel="noopener" class="social-link" title="GitHub">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/karen-safaie/" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="mailto:karensefaie@gmail.com" class="social-link" title="Email">
+              <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="hero-avatar">
+            <div class="avatar-placeholder">KS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title" data-en="About Me" data-fa="درباره من">About Me</h2>
+        <div class="section-divider"></div>
+        <div class="about-content">
+          <div class="about-text">
+            <p data-en="I'm a passionate full-stack web developer with expertise in building modern, responsive web applications. I love turning complex problems into simple, beautiful solutions." data-fa="من یک توسعه‌دهنده full-stack وب هستم که به ساختن اپلیکیشن‌های مدرن و واکنش‌گرا علاقه دارم. عاشق تبدیل مسائل پیچیده به راه‌حل‌های ساده و زیبا هستم.">
+              I'm a passionate full-stack web developer with expertise in building modern, responsive web applications. I love turning complex problems into simple, beautiful solutions.
+            </p>
+            <p data-en="From database design to pixel-perfect interfaces, I enjoy every aspect of web development. I believe in writing clean, maintainable code that stands the test of time." data-fa="از طراحی پایگاه داده تا رابط‌های کاربری دقیق، از تمام جنبه‌های توسعه وب لذت می‌برم. به نوشتن کد تمیز و قابل نگهداری که در طول زمان پایدار باشد اعتقاد دارم.">
+              From database design to pixel-perfect interfaces, I enjoy every aspect of web development. I believe in writing clean, maintainable code that stands the test of time.
+            </p>
+            <div class="about-info">
+              <div class="info-item">
+                <span class="info-label" data-en="Name:" data-fa="نام:">Name:</span>
+                <span>Karan Safaie Qadi</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label" data-en="Email:" data-fa="ایمیل:">Email:</span>
+                <span>karensefaie@gmail.com</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label" data-en="Location:" data-fa="موقعیت:">Location:</span>
+                <span data-en="Iran, Mazandaran" data-fa="ایران، مازندران">Iran, Mazandaran</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label" data-en="Availability:" data-fa="وضعیت:">Availability:</span>
+                <span data-en="Open to opportunities" data-fa="آماده همکاری">Open to opportunities</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number" data-target="3">0</span>
+              <span class="stat-label" data-en="Years Experience" data-fa="سال تجربه">Years Experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="25">0</span>
+              <span class="stat-label" data-en="Projects Done" data-fa="پروژه انجام شده">Projects Done</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="10">0</span>
+              <span class="stat-label" data-en="Open Source Repos" data-fa="مخازن متن‌باز">Open Source Repos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title" data-en="My Skills" data-fa="مهارت‌های من">My Skills</h2>
+        <div class="section-divider"></div>
+        <div class="skills-content">
+          <div class="skill-category">
+            <h3 class="skill-category-title" data-en="Frontend" data-fa="فرانت‌اند">Frontend</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML5 & CSS3</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>JavaScript (ES6+)</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Bootstrap & Tailwind</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="88"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>jQuery</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-category-title" data-en="Backend" data-fa="بک‌اند">Backend</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>PHP</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Node.js</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="82"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>MySQL</span>
+                  <span class="skill-percent">83%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="83"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>REST API</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title" data-en="My Projects" data-fa="پروژه‌های من">My Projects</h2>
+        <div class="section-divider"></div>
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all" data-en="All" data-fa="همه">All</button>
+          <button class="filter-btn" data-filter="frontend" data-en="Frontend" data-fa="فرانت‌اند">Frontend</button>
+          <button class="filter-btn" data-filter="backend" data-en="Backend" data-fa="بک‌اند">Backend</button>
+          <button class="filter-btn" data-filter="fullstack" data-en="Full-Stack" data-fa="فول‌استک">Full-Stack</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="section blog">
+      <div class="container">
+        <h2 class="section-title" data-en="Latest Posts" data-fa="آخرین نوشته‌ها">Latest Posts</h2>
+        <div class="section-divider"></div>
+        <div class="blog-search">
+          <input type="text" id="blogSearch" class="search-input" placeholder="Search posts..." data-en-placeholder="Search posts..." data-fa-placeholder="جستجوی نوشته‌ها...">
+        </div>
+        <div class="blog-grid" id="blogGrid">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title" data-en="Get In Touch" data-fa="تماس با من">Get In Touch</h2>
+        <div class="section-divider"></div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <h4 data-en="Email" data-fa="ایمیل">Email</h4>
+                <a href="mailto:karensefaie@gmail.com">karensefaie@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <h4 data-en="Location" data-fa="موقعیت">Location</h4>
+                <p data-en="Iran, Mazandaran" data-fa="ایران، مازندران">Iran, Mazandaran</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">💼</span>
+              <div>
+                <h4 data-en="LinkedIn" data-fa="لینکدین">LinkedIn</h4>
+                <a href="https://www.linkedin.com/in/karen-safaie/" target="_blank" rel="noopener">linkedin.com/in/karen-safaie</a>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="formName" class="form-input" required placeholder="Your Name" data-en-placeholder="Your Name" data-fa-placeholder="نام شما">
+            </div>
+            <div class="form-group">
+              <input type="email" id="formEmail" class="form-input" required placeholder="Your Email" data-en-placeholder="Your Email" data-fa-placeholder="ایمیل شما">
+            </div>
+            <div class="form-group">
+              <input type="text" id="formSubject" class="form-input" placeholder="Subject" data-en-placeholder="Subject" data-fa-placeholder="موضوع">
+            </div>
+            <div class="form-group">
+              <textarea id="formMessage" class="form-input form-textarea" required rows="5" placeholder="Your Message" data-en-placeholder="Your Message" data-fa-placeholder="پیام شما"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit" data-en="Send Message" data-fa="ارسال پیام">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p data-en="&copy; 2026 Karan Safaie Qadi. All rights reserved." data-fa="© ۲۰۲۶ کارن صفایی. تمام حقوق محفوظ است.">&copy; 2026 Karan Safaie Qadi. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Karan-Safaie-Qadi" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/karen-safaie/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:karensefaie@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <script src="js/theme.js"></script>
+  <script src="js/blog.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

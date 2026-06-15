@@ -878,3 +878,20 @@ img {
   }
 
   .hero-name {
+    font-size: 1.6rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-stats {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+[dir="rtl"] .section-divider {
+  margin: 0 auto 50px;
+}

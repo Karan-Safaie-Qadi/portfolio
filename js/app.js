@@ -38,3 +38,43 @@
         hamburger.classList.toggle('active');
         nav.classList.toggle('active');
       });
+
+      nav.querySelectorAll('.nav-link').forEach(function(link) {
+        link.addEventListener('click', function() {
+          hamburger.classList.remove('active');
+          nav.classList.remove('active');
+        });
+      });
+    }
+  }
+
+  function initNavScroll() {
+    var header = document.getElementById('header');
+    var navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 50) {
+        header.classList.add('header-scrolled');
+      } else {
+        header.classList.remove('header-scrolled');
+      }
+
+      var current = '';
+      var sections = document.querySelectorAll('section');
+      sections.forEach(function(section) {
+        var top = section.offsetTop - 120;
+        if (window.scrollY >= top) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(function(link) {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  }
+
+  function initScrollTop() {

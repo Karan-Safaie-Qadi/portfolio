@@ -108,3 +108,18 @@
       {
         title: 'SafaRouter',
         desc: 'A complete frontend router inspired by Next.js App Router for vanilla JS.',
+        tags: ['JavaScript', 'Router', 'Frontend'],
+        category: 'frontend',
+        link: 'https://github.com/Karan-Safaie-Qadi/SafaRouter'
+      },
+      {
+        title: 'Admin Panel',
+        desc: 'A modern SPA admin panel for digital products stores with charts and CRUD.',
+        tags: ['JavaScript', 'CSS', 'HTML'],
+        category: 'frontend',
+        link: 'https://github.com/Karan-Safaie-Qadi/admin-panel'
+      },
+      {
+        title: 'Link Shortener',
+        desc: 'A lightweight URL shortener built with Node.js, Express, and JSON storage.',
+        tags: ['Node.js', 'Express', 'API'],

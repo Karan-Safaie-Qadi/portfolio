@@ -123,3 +123,42 @@
         title: 'Link Shortener',
         desc: 'A lightweight URL shortener built with Node.js, Express, and JSON storage.',
         tags: ['Node.js', 'Express', 'API'],
+        category: 'backend',
+        link: 'https://github.com/Karan-Safaie-Qadi/link-shortener'
+      },
+      {
+        title: 'Backend System',
+        desc: 'A ready-made PHP library for e-commerce site backends with OOP architecture.',
+        tags: ['PHP', 'MySQL', 'OOP'],
+        category: 'backend',
+        link: 'https://github.com/Karan-Safaie-Qadi/Backend-System'
+      },
+      {
+        title: 'Portfolio Website',
+        desc: 'This personal portfolio website built with vanilla HTML, CSS, and JavaScript.',
+        tags: ['HTML', 'CSS', 'JavaScript'],
+        category: 'frontend',
+        link: 'https://github.com/Karan-Safaie-Qadi/portfolio'
+      }
+    ];
+
+    function renderProjects(projectsArray) {
+      var html = '';
+      projectsArray.forEach(function(project) {
+        html += '<div class="project-card fade-in">';
+        html += '<h3 class="project-card-title">' + project.title + '</h3>';
+        html += '<p class="project-card-desc">' + project.desc + '</p>';
+        html += '<div class="project-card-tags">';
+        project.tags.forEach(function(tag) {
+          html += '<span class="project-tag">' + tag + '</span>';
+        });
+        html += '</div>';
+        html += '<a href="' + project.link + '" target="_blank" rel="noopener" class="project-card-link">View Project â†’</a>';
+        html += '</div>';
+      });
+      grid.innerHTML = html;
+      observeElements();
+    }
+
+    window.projectData = projects;
+    renderProjects(projects);

@@ -78,3 +78,33 @@
   }
 
   function initScrollTop() {
+    var btn = document.getElementById('scrollTop');
+
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 400) {
+        btn.classList.add('visible');
+      } else {
+        btn.classList.remove('visible');
+      }
+    });
+
+    btn.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  function initProjects() {
+    var grid = document.getElementById('projectsGrid');
+    if (!grid) return;
+
+    var projects = [
+      {
+        title: 'SQL Dashboard',
+        desc: 'A professional SQL management library for Node.js admin panels.',
+        tags: ['TypeScript', 'Node.js', 'SQL'],
+        category: 'backend',
+        link: 'https://github.com/Karan-Safaie-Qadi/sql-dashboard'
+      },
+      {
+        title: 'SafaRouter',
+        desc: 'A complete frontend router inspired by Next.js App Router for vanilla JS.',

@@ -263,3 +263,28 @@
   }
 
   function animateCounter(element) {
+    var target = parseInt(element.getAttribute('data-target'));
+    if (isNaN(target)) return;
+
+    var current = 0;
+    var increment = Math.ceil(target / 40);
+    var timer = setInterval(function() {
+      current += increment;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      element.textContent = current;
+    }, 30);
+  }
+
+  function initSkillBars() {
+    var bars = document.querySelectorAll('.skill-progress');
+
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            var width = entry.target.getAttribute('data-width');
+            entry.target.style.width = width + '%';
+            observer.unobserve(entry.target);

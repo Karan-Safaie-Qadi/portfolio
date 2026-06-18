@@ -198,3 +198,48 @@
 
       if (!name || !email || !message) {
         alert(currentLang === 'fa' ? 'Ù„Ø·ÙØ§Ù‹ ØªÙ…Ø§Ù… ÙÛŒÙ„Ø¯Ù‡Ø§ÛŒ Ø§Ù„Ø²Ø§Ù…ÛŒ Ø±Ø§ Ù¾Ø± Ú©Ù†ÛŒØ¯.' : 'Please fill in all required fields.');
+        return;
+      }
+
+      if (!isValidEmail(email)) {
+        alert(currentLang === 'fa' ? 'Ù„Ø·ÙØ§Ù‹ ÛŒÚ© Ø§ÛŒÙ…ÛŒÙ„ Ù…Ø¹ØªØ¨Ø± ÙˆØ§Ø±Ø¯ Ú©Ù†ÛŒØ¯.' : 'Please enter a valid email address.');
+        return;
+      }
+
+      var mailto = 'mailto:karensefaie@gmail.com?subject=' + encodeURIComponent(subject || 'Portfolio Contact') + '&body=' + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+      window.location.href = mailto;
+
+      form.reset();
+    });
+  }
+
+  function isValidEmail(email) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  }
+
+  function initScrollAnimations() {
+    observeElements();
+  }
+
+  function observeElements() {
+    var elements = document.querySelectorAll('.fade-in');
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      elements.forEach(function(el) {
+        observer.observe(el);
+      });
+    } else {
+      elements.forEach(function(el) { el.classList.add('visible'); });
+    }
+  }
+
+  function initCounters() {
+    var counters = document.querySelectorAll('.stat-number');

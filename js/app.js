@@ -162,3 +162,39 @@
 
     window.projectData = projects;
     renderProjects(projects);
+
+    window.filterProjects = function(category) {
+      if (category === 'all') {
+        renderProjects(projects);
+      } else {
+        renderProjects(projects.filter(function(p) { return p.category === category; }));
+      }
+    };
+  }
+
+  function initFilterButtons() {
+    document.querySelectorAll('.filter-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.filter-btn').forEach(function(b) { b.classList.remove('active'); });
+        this.classList.add('active');
+        if (window.filterProjects) {
+          window.filterProjects(this.getAttribute('data-filter'));
+        }
+      });
+    });
+  }
+
+  function initContactForm() {
+    var form = document.getElementById('contactForm');
+    if (!form) return;
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      var name = document.getElementById('formName').value.trim();
+      var email = document.getElementById('formEmail').value.trim();
+      var subject = document.getElementById('formSubject').value.trim();
+      var message = document.getElementById('formMessage').value.trim();
+
+      if (!name || !email || !message) {
+        alert(currentLang === 'fa' ? 'Ù„Ø·ÙØ§Ù‹ ØªÙ…Ø§Ù… ÙÛŒÙ„Ø¯Ù‡Ø§ÛŒ Ø§Ù„Ø²Ø§Ù…ÛŒ Ø±Ø§ Ù¾Ø± Ú©Ù†ÛŒØ¯.' : 'Please fill in all required fields.');

@@ -243,3 +243,23 @@
 
   function initCounters() {
     var counters = document.querySelectorAll('.stat-number');
+
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      counters.forEach(function(counter) {
+        observer.observe(counter);
+      });
+    } else {
+      counters.forEach(function(counter) { animateCounter(counter); });
+    }
+  }
+
+  function animateCounter(element) {

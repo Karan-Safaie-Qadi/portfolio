@@ -328,3 +328,27 @@
 
   function updateLanguage(lang) {
     var isRtl = lang === 'fa';
+
+    document.documentElement.setAttribute('dir', isRtl ? 'rtl' : 'ltr');
+    document.documentElement.setAttribute('lang', lang);
+
+    document.querySelectorAll('[data-' + lang + ']').forEach(function(el) {
+      var key = 'data-' + lang;
+      var placeholderKey = key + '-placeholder';
+      if (el.hasAttribute(key)) {
+        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+          el.setAttribute('placeholder', el.getAttribute(placeholderKey) || el.getAttribute(key));
+        } else {
+          el.innerHTML = el.getAttribute(key);
+        }
+      }
+    });
+
+    BlogApp.setLanguage(lang);
+
+    if (window.filterProjects) {
+      window.filterProjects(document.querySelector('.filter-btn.active').getAttribute('data-filter'));
+    }
+  }
+
+})();

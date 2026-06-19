@@ -308,3 +308,23 @@
       var debounceTimer;
       searchInput.addEventListener('input', function() {
         clearTimeout(debounceTimer);
+        debounceTimer = setTimeout(function() {
+          BlogApp.filterPosts(searchInput.value);
+        }, 300);
+      });
+    }
+  }
+
+  function initLangToggle() {
+    var toggle = document.getElementById('langToggle');
+    if (!toggle) return;
+
+    toggle.addEventListener('click', function() {
+      currentLang = currentLang === 'en' ? 'fa' : 'en';
+      toggle.textContent = currentLang === 'en' ? 'EN' : 'FA';
+      updateLanguage(currentLang);
+    });
+  }
+
+  function updateLanguage(lang) {
+    var isRtl = lang === 'fa';

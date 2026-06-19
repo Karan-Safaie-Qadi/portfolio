@@ -288,3 +288,23 @@
             var width = entry.target.getAttribute('data-width');
             entry.target.style.width = width + '%';
             observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.3 });
+
+      bars.forEach(function(bar) { observer.observe(bar); });
+    } else {
+      bars.forEach(function(bar) {
+        bar.style.width = bar.getAttribute('data-width') + '%';
+      });
+    }
+  }
+
+  function initBlog() {
+    BlogApp.init(currentLang);
+
+    var searchInput = document.getElementById('blogSearch');
+    if (searchInput) {
+      var debounceTimer;
+      searchInput.addEventListener('input', function() {
+        clearTimeout(debounceTimer);

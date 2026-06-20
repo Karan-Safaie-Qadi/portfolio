@@ -48,3 +48,38 @@ const BlogApp = (function() {
       html += '<p class="blog-card-excerpt">' + escapeHtml(excerpt) + '</p>';
       html += '<span class="blog-card-date">' + escapeHtml(post.date) + '</span>';
       html += '</article>';
+    });
+
+    grid.innerHTML = html;
+    observeElements();
+  }
+
+  function filterPosts(query) {
+    const q = query.toLowerCase().trim();
+    if (!q) {
+      renderPosts(posts);
+      return;
+    }
+
+    var filtered = posts.filter(function(post) {
+      var title = (post.title + ' ' + post.titleFa).toLowerCase();
+      var excerpt = (post.excerpt + ' ' + post.excerptFa).toLowerCase();
+      var category = (post.category + ' ' + (post.categoryFa || '')).toLowerCase();
+      return title.indexOf(q) !== -1 || excerpt.indexOf(q) !== -1 || category.indexOf(q) !== -1;
+    });
+
+    renderPosts(filtered);
+  }
+
+  function escapeHtml(text) {
+    var div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  function observeElements() {
+    var elements = document.querySelectorAll('.fade-in');
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {

@@ -1,0 +1,58 @@
+{
+  "posts": [
+    {
+      "title": "Getting Started with Vanilla JavaScript SPA",
+      "titleFa": "شروع کار با SPA جاوااسکریپت خالص",
+      "excerpt": "Learn how to build a single-page application without any framework using plain JavaScript.",
+      "excerptFa": "یاد بگیرید چگونه یک اپلیکیشن تک صفحه‌ای بدون هیچ فریم‌ورکی با جاوااسکریپت خالص بسازید.",
+      "category": "JavaScript",
+      "categoryFa": "جاوااسکریپت",
+      "date": "June 15, 2026"
+    },
+    {
+      "title": "CSS Custom Properties for Dynamic Theming",
+      "titleFa": "متغیرهای CSS برای تم‌بندی پویا",
+      "excerpt": "How to use CSS custom properties to create dark and light themes effortlessly.",
+      "excerptFa": "چگونه با استفاده از متغیرهای CSS تم‌های تیره و روشن بسازید.",
+      "category": "CSS",
+      "categoryFa": "سی‌اس‌اس",
+      "date": "June 10, 2026"
+    },
+    {
+      "title": "Building a Responsive Navigation with CSS Flexbox",
+      "titleFa": "ساخت ناوبری واکنش‌گرا با Flexbox",
+      "excerpt": "A step-by-step guide to creating mobile-friendly navigation menus.",
+      "excerptFa": "راهنمای گام به گام ساخت منوهای ناوبری سازگار با موبایل.",
+      "category": "CSS",
+      "categoryFa": "سی‌اس‌اس",
+      "date": "June 5, 2026"
+    },
+    {
+      "title": "Understanding the DOM: A Beginner's Guide",
+      "titleFa": "آشنایی با DOM: راهنمای مبتدیان",
+      "excerpt": "Everything you need to know about the Document Object Model in JavaScript.",
+      "excerptFa": "همه چیز درباره مدل شیء سند در جاوااسکریپت.",
+      "category": "JavaScript",
+      "categoryFa": "جاوااسکریپت",
+      "date": "May 28, 2026"
+    },
+    {
+      "title": "PHP OOP: Building Reusable Code",
+      "titleFa": "PHP شیءگرا: ساخت کد قابل استفاده مجدد",
+      "excerpt": "Learn object-oriented programming in PHP with practical examples.",
+      "excerptFa": "برنامه‌نویسی شیءگرا در PHP را با مثال‌های عملی یاد بگیرید.",
+      "category": "PHP",
+      "categoryFa": "پی‌اچ‌پی",
+      "date": "May 20, 2026"
+    },
+    {
+      "title": "MySQL Query Optimization Tips",
+      "titleFa": "نکات بهینه‌سازی کوئری MySQL",
+      "excerpt": "Simple techniques to make your database queries run faster.",
+      "excerptFa": "تکنیک‌های ساده برای سریع‌تر اجرا شدن کوئری‌های دیتابیس.",
+      "category": "Database",
+      "categoryFa": "پایگاه داده",
+      "date": "May 12, 2026"
+    }
+  ]
+}

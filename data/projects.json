@@ -1,0 +1,44 @@
+[
+  {
+    "title": "SQL Dashboard",
+    "desc": "A professional SQL management library for Node.js admin panels.",
+    "tags": ["TypeScript", "Node.js", "SQL"],
+    "category": "backend",
+    "link": "https://github.com/Karan-Safaie-Qadi/sql-dashboard"
+  },
+  {
+    "title": "SafaRouter",
+    "desc": "A complete frontend router for vanilla JS projects.",
+    "tags": ["JavaScript", "Router", "Frontend"],
+    "category": "frontend",
+    "link": "https://github.com/Karan-Safaie-Qadi/SafaRouter"
+  },
+  {
+    "title": "Admin Panel",
+    "desc": "A modern SPA admin panel for digital products stores.",
+    "tags": ["JavaScript", "CSS", "HTML"],
+    "category": "frontend",
+    "link": "https://github.com/Karan-Safaie-Qadi/admin-panel"
+  },
+  {
+    "title": "Link Shortener",
+    "desc": "A lightweight URL shortener with Node.js and Express.",
+    "tags": ["Node.js", "Express", "API"],
+    "category": "backend",
+    "link": "https://github.com/Karan-Safaie-Qadi/link-shortener"
+  },
+  {
+    "title": "Backend System",
+    "desc": "A PHP library for e-commerce backends with OOP architecture.",
+    "tags": ["PHP", "MySQL", "OOP"],
+    "category": "backend",
+    "link": "https://github.com/Karan-Safaie-Qadi/Backend-System"
+  },
+  {
+    "title": "Portfolio Website",
+    "desc": "Personal portfolio built with vanilla HTML, CSS, and JavaScript.",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "category": "frontend",
+    "link": "https://github.com/Karan-Safaie-Qadi/portfolio"
+  }
+]

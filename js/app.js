@@ -153,7 +153,7 @@
           html += '<span class="project-tag">' + tag + '</span>';
         });
         html += '</div>';
-        html += '<a href="' + project.link + '" target="_blank" rel="noopener" class="project-card-link">View Project â†’</a>';
+        html += '<a href="' + project.link + '" target="_blank" rel="noopener" class="project-card-link">View Project →</a>';
         html += '</div>';
       });
       grid.innerHTML = html;
@@ -197,12 +197,12 @@
       var message = document.getElementById('formMessage').value.trim();
 
       if (!name || !email || !message) {
-        alert(currentLang === 'fa' ? 'Ù„Ø·ÙØ§Ù‹ ØªÙ…Ø§Ù… ÙÛŒÙ„Ø¯Ù‡Ø§ÛŒ Ø§Ù„Ø²Ø§Ù…ÛŒ Ø±Ø§ Ù¾Ø± Ú©Ù†ÛŒØ¯.' : 'Please fill in all required fields.');
+        alert(currentLang === 'fa' ? 'لطفاً تمام فیلدهای الزامی را پر کنید.' : 'Please fill in all required fields.');
         return;
       }
 
       if (!isValidEmail(email)) {
-        alert(currentLang === 'fa' ? 'Ù„Ø·ÙØ§Ù‹ ÛŒÚ© Ø§ÛŒÙ…ÛŒÙ„ Ù…Ø¹ØªØ¨Ø± ÙˆØ§Ø±Ø¯ Ú©Ù†ÛŒØ¯.' : 'Please enter a valid email address.');
+        alert(currentLang === 'fa' ? 'لطفاً یک ایمیل معتبر وارد کنید.' : 'Please enter a valid email address.');
         return;
       }
 
